@@ -127,3 +127,23 @@ https://armytekstore.com/flashlights/models/bear/armytek-bear-wrg/
 The slide images themselves were not visually reviewed: source servers
 return 403 to the development environment. The image content must not be
 represented as screened or approved. Owner review remains necessary.
+
+COMPANY DESCRIPTION UPDATE — 27 November 2026
+Requested reference: https://armytek.com/about-armytek
+Direct retrieval of that page timed out or returned 403. The narrative was
+adapted using the indexed official brand material and the available English
+Armytek company presentation, rather than claiming a full read of that page.
+https://armytekstore.de/en.html
+https://armytek.com/images/companies/1/Armytek_Catalog.pdf
+https://armytek.fr/about-armytek/
+The German-hosted English presentation was directly readable; the catalogue
+introduction and French-hosted English About text were available in search
+excerpts. The full catalogue PDF was too large for direct web retrieval.
+
+Applied themes: lighting development, optics/electronics/mechanical design,
+component selection, durability, useful formats and brand-owned production.
+Factory/development statements describe the Armytek brand. The Hong Kong
+entity's legal records and wholesale activity are stated separately.
+No global company founding dates, country counts, factory ownership by the
+Hong Kong entity or blanket performance/warranty guarantees were introduced.
+No additional photographs or external resources were added in this update.

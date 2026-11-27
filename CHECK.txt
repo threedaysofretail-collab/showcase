@@ -64,3 +64,14 @@ LIMIT — English image text and visual contents have not been reviewed; owner
 review is required before the final bank-facing release. HTML text filtering
 does not inspect pixels in remotely hosted images.
 LIMIT — Host anti-abuse settings and future source-image changes are external.
+
+COMPANY DESCRIPTION UPDATE
+PASS — About page and home-page company block use the new English copy.
+PASS — Company identifiers, office details, contact and incorporation retained.
+PASS — Brand development/production wording kept separate from HK legal facts.
+PASS — No new dates, global statistics or blanket warranty/performance promises.
+PASS — Existing layout classes retained for desktop and mobile presentation.
+PASS — Links, metadata, existing model navigation and enquiry checks pass.
+PASS — Current text/path content filter reports no prohibited terms.
+LIMIT — The requested About URL could not be read directly; official-source
+availability and the sources actually used are recorded in SOURCES.txt.
