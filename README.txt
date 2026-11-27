@@ -82,8 +82,7 @@ Regional store promises are not automatically asserted for this company.
 The requested wholesale reference could not be retrieved during research.
 
 No embedded map, remote font, tracking script, external framework or PHP is
-used. Product-description images are the external-resource exception described
-below; they are loaded directly by the visitor's browser.
+used. Product-description images are hosted locally as described below.
 The privacy note uses session storage for one dismissal preference only.
 Names, addresses and form entries are not saved in browser storage.
 
@@ -116,29 +115,21 @@ Category pages show all models and Previous/Next controls above the active
 product. Numbered buttons and a total count expose the full range. Mobile
 uses two selector columns and full-width Previous/Next controls. The home
 and catalogue overview show 7/3/2 model counts and 12 models in total.
-Descriptions now use direct image URLs as described below.
+Descriptions now use local image URLs as described below.
 
-REMOTE PRODUCT DESCRIPTIONS
-All 12 models include their model-specific English infographic sets
-(267 image links in total). URLs were extracted from saved official
-product-page HTML, not generated from assumed number sequences. Crystal
-USB-C uses F07102G (not the older Crystal Pro). Text specifications, enquiry
-links and Product structured data remain available. The visible descriptive
-paragraphs have been replaced by images below the main product panel.
+LOCAL PRODUCT DESCRIPTIONS — 27 November 2026
+The owner-supplied Slides(2).zip contains 120 JPEG files for 12 models.
+114 original JPEG files are stored under assets/img/slides/<model>/<number>.jpg.
+No image re-encoding, cropping or resizing is applied. Original file numbering
+is retained in paths; accessible labels count only displayed images.
 
-The diagnostic page has been removed after the owner confirmed direct
-image loading in their browser. No image files were added to the repository.
-Images have no src until their model is active and an IntersectionObserver
-reports that they are near the viewport. In older browsers, native lazy
-loading is used for the active model. No retries, proxy, preload or polling.
-Direct fragment entry activates the requested model before any images load.
-Tap an image to open its full size. Failed images show an English fallback
-with an original-image link.
-Without JavaScript an original-description link is available instead.
-The Privacy Policy describes the external image requests.
+Excluded originals:
+wizard-wr: 02, 07; elf-wr: 02; prime-pro: 03, 04; crystal-3d: 10.
+These exclusions retain the prior review decision for wording and imagery.
+All other models display ten images. wizard-wr and prime-pro display eight;
+elf-wr and crystal-3d display nine.
 
-Visual content inside the external slide images could not be reviewed from
-the development environment because the source hosts deny its requests.
-The owner must review the displayed images against the content brief and
-identify any slide that needs removal before final bank-facing release.
-External images may change or stop loading independently of this code.
+The existing lazy image loader, full-size links, model switching and error
+states remain unchanged. All image and fallback links point to local files.
+Without JavaScript, each model provides links to all its retained local images.
+There are no external product-description links in category pages.

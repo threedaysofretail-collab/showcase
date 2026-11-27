@@ -1,6 +1,7 @@
 ARMYTEK B2B WEBSITE — VERIFICATION
 Date: 27 November 2026
-Stage: external product-description integration review; no release archive created.
+Stage: local product-description migration; no release archive created.
+The latest LOCAL DESCRIPTION UPDATE below supersedes historical external-image notes.
 
 PASS — 14 English HTML pages, unique titles and descriptions.
 PASS — 3 catalogue categories and 12 complete model slides.
@@ -78,3 +79,17 @@ availability and the sources actually used are recorded in SOURCES.txt.
 
 COPY REVIEW — 27 November 2026
 Homepage hero note and fact strip removed. Marketing copy and shared footers streamlined; company records remain in the company, contacts and legal pages and config.js. All 14 HTML pages reviewed and scanned for restricted terminology and Cyrillic. Existing product specifications, image URLs, links, contact data and form logic preserved. Remote infographic pixels have not been visually reviewed. No real-browser or email-delivery test was run for this copy revision.
+
+LOCAL DESCRIPTION UPDATE — 27 November 2026
+PASS — 114 original JPEG files copied byte-for-byte from Slides(2).zip.
+PASS — Twelve model mappings: 10 each except wizard-wr/prime-pro (8 each)
+       and elf-wr/crystal-3d (9 each); original numbering retained in paths.
+PASS — All JPEG files decode; dimensions are 2500 by 1563 pixels.
+PASS — All 114 description images and full-size/fallback links are local.
+PASS — Category pages contain no original-description or external-image URLs.
+PASS — No-JavaScript links expose every retained local image.
+PASS — All local HTML page/asset paths exist; HTML IDs remain unique.
+PASS — Existing JavaScript syntax; CSS, JS and config.js unchanged.
+PASS — Existing company records and marketing copy retained.
+LIMIT — A local rendered-browser test could not run: Chromium is absent
+        and the browser download is blocked. Live verification follows publication.

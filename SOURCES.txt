@@ -59,8 +59,8 @@ IMAGE PROVENANCE
 The owner supplied the studio product images earlier in this project.
 All twelve selected product originals and the brand artwork were visually reviewed.
 Product images are locally optimised WebP (up to 1000 pixels wide), plus
-local brand PNG and a small SVG favicon. New description slides use external
-URLs listed below; the local studio photos remain unchanged.
+local brand PNG and a small SVG favicon. Description slides now use owner-supplied local JPEG files; the local studio
+photos remain unchanged. Historical product-page references are listed below.
 
 DARK PRESENTATION UPDATE
 Reference: owner-supplied armytek-bank-dark-v5.zip, 27 November 2026.
@@ -83,50 +83,12 @@ gray text, and solid #f9b000 accents. No blue-tinted interface colours remain.
 Existing photographs retain their natural colours. Layout and behaviour are
 unchanged.
 
-REMOTE ENGLISH DESCRIPTION SLIDES
-Source: saved official product-page HTML from the project research.
-Owner confirmed browser embedding on 27 November 2026. No image downloads
-are included in this update. Individual URLs remain in the category HTML.
-
-wizard-wr | F06901PC | 20 slides
-https://armytek.com/flashlights/models/wizard/armytek-wizard-c2-wr-pcb-white/
-
-wizard-max | F06701PC | 22 slides
-https://armytek.com/flashlights/models/wizard/armytek-wizard-c2-pro-max-pcb-white/
-
-wizard-lr | F06702PC | 23 slides
-https://armytek.com/flashlights/models/wizard/armytek-wizard-c2-pro-max-lr-pcb-white/
-
-elf-c2 | F05103PC | 22 slides
-https://armytek.com/flashlights/models/elf/armytek-elf-c2-usb-c-pcb-white/
-
-elf-max | F10701PC | 24 slides
-https://armytek.com/flashlights/models/elf/armytek-elf-c2-max-usb-c-pcb-white/
-
-elf-lr | F10702PC | 25 slides
-https://armytek.com/flashlights/models/elf/armytek-elf-c2-max-lr-usb-c-pcb-white/
-
-elf-wr | F10801PC | 25 slides
-https://armytek.com/flashlights/models/elf/armytek-elf-c2-max-wr-usb-c-pcb-white/
-
-prime-pro | F08101C | 19 slides
-https://armytek.com/flashlights/models/prime/armytek-prime-c2-pro-magnet-usb-white/
-
-prime-max | F08601C | 20 slides
-https://armytek.com/flashlights/models/prime/armytek-prime-c2-pro-max-white/
-
-crystal | F07102G | 22 slides
-https://armytek.com/flashlights/models/crystal/armytek-crystal-usb-c-grey/
-
-crystal-3d | F10101R | 25 slides
-https://armytekstore.com/flashlights/armytek-crystal-pro-3d-red/
-
-bear | F09901C | 20 slides
-https://armytekstore.com/flashlights/models/bear/armytek-bear-wrg/
-
-The slide images themselves were not visually reviewed: source servers
-return 403 to the development environment. The image content must not be
-represented as screened or approved. Owner review remains necessary.
+LOCAL ENGLISH DESCRIPTION SLIDES
+Source: owner-supplied Slides(2).zip, 27 November 2026.
+120 original JPEG files; 114 retained after visual review and the prior
+exclusion decisions. Files are copied byte-for-byte to assets/img/slides/.
+Model mapping follows the archive filenames. See README.txt for exclusions.
+The former 267 external-image references are no longer used by category pages.
 
 COMPANY DESCRIPTION UPDATE — 27 November 2026
 Requested reference: https://armytek.com/about-armytek
