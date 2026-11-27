@@ -93,3 +93,12 @@ provider arrangements before final release; this is not a certification.
 VALIDATION
 See CHECK.txt for the actual checks performed and remaining live review.
 Do not claim that an email has been delivered based on the draft preview.
+
+DARK PRESENTATION — 27 November 2026
+All pages use a graphite theme, readable light text and warm yellow CTAs.
+The home page uses five local photographs adapted from the owner-supplied
+reference archive: workbench, maintenance, outdoor route, cycling and camping.
+Category/model structure, company records and the email draft remain intact.
+The theme is shared through assets/css/site.css. HTML style links include a
+version query so browsers request the new theme after publication.
+No backend files or alternative contact records are added by this update.

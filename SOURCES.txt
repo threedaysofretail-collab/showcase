@@ -57,10 +57,18 @@ Crystal Pro 3D: 210/45/90/20 lm, 22/10/13/8 m;
 
 IMAGE PROVENANCE
 The owner supplied the studio product images earlier in this project.
-All twelve selected originals and the brand artwork were visually reviewed.
-Images are locally optimised WebP (up to 1000 pixels wide), plus local brand
-PNG and a small SVG favicon. No product image is loaded from another host.
-No stock scenery or lifestyle image was added to this version.
+All twelve selected product originals and the brand artwork were visually reviewed.
+Product images are locally optimised WebP (up to 1000 pixels wide), plus
+local brand PNG and a small SVG favicon. No image is loaded from another host.
+
+DARK PRESENTATION UPDATE
+Reference: owner-supplied armytek-bank-dark-v5.zip, 27 November 2026.
+Graphite colours, amber accents, rounded panels and photo-led sections were
+adapted to the existing website. Five inspected owner-supplied photographs
+were selected: scene-workbench, scene-service, scene-outdoors, scene-cycling
+and scene-camping. These WebP images are at most1200 pixels wide.
+The home page gains a practical application panel; product specifications,
+company data and the email-draft workflow remain unchanged.
 
 PRIVACY DRAFT REFERENCE
 https://eur-lex.europa.eu/eli/reg/2016/679/

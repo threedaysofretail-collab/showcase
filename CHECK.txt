@@ -1,11 +1,11 @@
 ARMYTEK B2B WEBSITE — VERIFICATION
 Date: 27 November 2026
-Stage: first review version; no release archive created.
+Stage: dark presentation review; no release archive created.
 
 PASS — 14 English HTML pages, unique titles and descriptions.
 PASS — 3 catalogue categories and 12 complete model slides.
 PASS — 12 Product structured-data entries without prices/offers.
-PASS — 504 operational local page, asset and fragment references.
+PASS — 506 operational local page, asset and fragment references.
 PASS — HTML IDs, labels, image alt text and dimensions.
 PASS — JavaScript syntax and CSS parse.
 PASS — Required/optional enquiry fields and English validation errors.
@@ -15,12 +15,12 @@ PASS — Draft reset after editing; copy and long-draft alternatives.
 PASS — Carousel buttons, wrapping, keyboard, model picker and touch.
 PASS — Vertical touch gestures do not change a model.
 PASS — Responsive CSS branches: 1920→1280→1024→900→768→680→390→360→1920.
-PASS — Main text, muted text, error text and CTA colour contrast >=4.5:1.
+PASS — Dark main/muted text, form notes, errors and CTA contrast >=4.5:1.
 PASS — No remote runtime scripts, fonts, maps or images.
 PASS — Only one non-personal browser-session preference is stored.
-PASS — 12 local model WebP images and the brand PNG decode correctly.
-PASS — All raster images <=1600 pixels wide.
-PASS — Visual review of each selected product image.
+PASS — 12 local model WebP images, 5 scene images and the brand PNG decode correctly.
+PASS — All raster images <=1200 pixels wide.
+PASS — Visual review of each selected product image and the selected scenes.
 PASS — Case-insensitive content filter over current paths and text files.
 PASS — Prohibited text matches: 0.
 PASS — No old compiled application or former image collection in this tree.
