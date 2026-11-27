@@ -1,0 +1,40 @@
+ARMYTEK B2B WEBSITE — VERIFICATION
+Date: 27 November 2026
+Stage: first review version; no release archive created.
+
+PASS — 14 English HTML pages, unique titles and descriptions.
+PASS — 3 catalogue categories and 12 complete model slides.
+PASS — 12 Product structured-data entries without prices/offers.
+PASS — 504 operational local page, asset and fragment references.
+PASS — HTML IDs, labels, image alt text and dimensions.
+PASS — JavaScript syntax and CSS parse.
+PASS — Required/optional enquiry fields and English validation errors.
+PASS — Model prefill, prepared email contents and recipient.
+PASS — No automatic form transmission or server submission endpoint.
+PASS — Draft reset after editing; copy and long-draft alternatives.
+PASS — Carousel buttons, wrapping, keyboard, model picker and touch.
+PASS — Vertical touch gestures do not change a model.
+PASS — Responsive CSS branches: 1920→1280→1024→900→768→680→390→360→1920.
+PASS — Main text, muted text, error text and CTA colour contrast >=4.5:1.
+PASS — No remote runtime scripts, fonts, maps or images.
+PASS — Only one non-personal browser-session preference is stored.
+PASS — 12 local model WebP images and the brand PNG decode correctly.
+PASS — All raster images <=1600 pixels wide.
+PASS — Visual review of each selected product image.
+PASS — Case-insensitive content filter over current paths and text files.
+PASS — Prohibited text matches: 0.
+PASS — No old compiled application or former image collection in this tree.
+
+LIMITS
+DOM/CSS tests do not measure actual rendered geometry in a real browser.
+Native email-application launch and message delivery require a real device.
+Apache/Nginx host configuration and deep unknown-URL error handling were
+not exercised. The README describes the host-specific error path.
+Commercial details remain quotation-based. No stock/dispatch guarantee.
+Source availability limitations are recorded in SOURCES.txt.
+The company should review the legal texts against its actual operations.
+
+OWNER-APPROVED CHANGES TO THE ORIGINAL BRIEF
+Static email workflow only; no PHP or database; no map; no public phone;
+no director information. Monday–Saturday09:00–18:00 Hong Kong time.
+The final archive is deferred until revisions have finished.

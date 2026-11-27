@@ -1,33 +1,95 @@
-Armytek - Flashlights & Headlamps Showcase
-==========================================
+ARMYTEK OPTOELECTRONICS LIMITED — B2B WEBSITE
 
-This is a self-contained build of the Armytek showcase site. It runs on any
-Windows machine with no installation and no internet connection required.
+This is a static website. No installation, compilation, npm, database or
+server application is needed. The root index.html is the home page.
 
-WHAT'S HERE
------------
-  dist/          The pre-built site (HTML, CSS, JS and all images).
-  start-site.bat Double-click this to run the site.
-  serve.ps1      The tiny static server the .bat uses (PowerShell, built into Windows).
-  README.txt     This file.
+QUICK START
+1. Upload the repository contents into your website document root.
+2. Review public company settings in config.js. No secret keys belong there.
+3. Open index.html through your HTTP/HTTPS website and check the pages.
+4. Prepare a test email draft and send it from your own email application.
+   The website itself does not send a message or collect form entries.
 
-HOW TO RUN
-----------
-  1. Extract this zip anywhere (e.g. Desktop or a USB stick).
-  2. Double-click "start-site.bat".
-  3. Your default browser opens the site at http://127.0.0.1:8080
+The final hosting archive will be created after design/content revisions.
+No release archive is included in this working version.
 
-  Keep the black window open while you use the site. Close it (or press
-  Ctrl+C in it) to stop the server.
+GITHUB PAGES
+Use Settings > Pages > Deploy from a branch > main > /(root).
+Expected preview: https://threedaysofretail-collab.github.io/showcase/
+This is the website itself; there is no dist directory or redirect wrapper.
+No custom domain is configured by the repository.
 
-  If port 8080 is busy, run from a command prompt with another port:
-      start-site.bat 9000
-  ...then open http://127.0.0.1:9000
+WHAT TO EDIT
+config.js                   Public company details and email subject.
+assets/css/site.css         Layout, colours, typography and mobile rules.
+assets/js/site.js           Menus, model carousels and email-draft behaviour.
+catalog/*.html              Category pages and model slides/specifications.
+index.html                  Home page; category links and short enquiry form.
+about.html                  Company profile and complete registration details.
+partnership.html / b2b.html  Cooperation process and quotation-based terms.
+contacts.html               Company address, business hours and email.
+contact-form.html           Full enquiry draft form.
+news.html                   Product highlights, not dated news announcements.
+privacy.html / terms.html   Website privacy and usage information.
+404.html                    Standalone error page.
+SOURCES.txt                 Research notes and specification references.
+CHECK.txt                   Verification results and limits.
+PLACEHOLDERS.txt             Open owner decisions and missing items, if any.
 
-NOTES
------
-  * No Node.js, Python or internet connection is needed - everything here is
-    pre-built and the server is just Windows PowerShell.
-  * Windows SmartScreen / "Unknown publisher" may ask once; choose "Run" /
-    "Allow" for start-site.bat.
-  * The site is a showcase only - real manufacturer specs, no prices, no store.
+Public company text is bound to config.js when JavaScript runs. Static HTML
+fallbacks and structured data match the initial approved settings. If legal
+details change, also update the marked HTML fallback text and structured
+data so no-JavaScript views and metadata remain consistent. Changing the
+production domain also requires updating canonical/Open Graph URLs,
+structured-data URLs, sitemap.xml and robots.txt.
+
+CONTACT MECHANISM
+Name, email, message and Privacy Policy acknowledgement are required.
+Company, phone and model are optional. This is a draft helper, not an online
+submission service. Prepare email displays a copyable draft. The visitor
+then opens an email application and sends the message themselves. If an
+email application is unavailable, copy the draft and use webmail. Very long
+drafts use the copy option instead of an unreliable email link.
+Editing a field invalidates the previous draft; prepare it again to use it.
+The website does not report that a message was sent or delivered.
+
+CAROUSELS
+Each category has its own static HTML page. JavaScript displays one model at
+a time. Previous/Next, Left/Right, Home/End, model links and horizontal touch
+swipes are supported. No automatic rotation is used. Without JavaScript,
+all model slides remain readable. Form controls remain disabled and direct
+email links remain available.
+
+HOSTING NOTES
+All operational asset/navigation links are relative. Production SEO URLs
+are absolute by design. On Apache, .htaccess supplies compression, caching,
+directory-listing protection and a domain-root custom error document.
+For a subdirectory, adapt the ErrorDocument path to that directory.
+Nginx ignores .htaccess; configure its own 404/caching/compression settings.
+GitHub Pages handles its own publication and ignores Apache directives.
+The 404.html file can always be opened directly; an error response at a
+deeply nested unknown URL may require a host-specific base path for assets.
+HTTPS redirection is commented out until hosting/certificates are ready.
+
+CONTENT NOTES
+The former compiled showcase and its assets are removed from the current
+working tree. Git history remains available for recovery.
+The selection contains 12 model slides in three neutral product categories.
+Photos are local studio/product images supplied earlier by the owner, with
+new size/format optimisation. The Elf C2 Max LR image shows its retail box.
+This is not a stock feed. Availability and order conditions are by quotation.
+Regional store promises are not automatically asserted for this company.
+The requested wholesale reference could not be retrieved during research.
+
+No embedded map, remote font, tracking script, external framework or PHP is
+used. Only visitor-initiated email links leave the site during normal use.
+The privacy note uses session storage for one dismissal preference only.
+Names, addresses and form entries are not saved in browser storage.
+
+Privacy/website terms describe this static enquiry workflow. The company
+should review its actual correspondence retention, hosting and email
+provider arrangements before final release; this is not a certification.
+
+VALIDATION
+See CHECK.txt for the actual checks performed and remaining live review.
+Do not claim that an email has been delivered based on the draft preview.
