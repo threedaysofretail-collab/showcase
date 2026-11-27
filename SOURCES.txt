@@ -59,7 +59,8 @@ IMAGE PROVENANCE
 The owner supplied the studio product images earlier in this project.
 All twelve selected product originals and the brand artwork were visually reviewed.
 Product images are locally optimised WebP (up to 1000 pixels wide), plus
-local brand PNG and a small SVG favicon. No image is loaded from another host.
+local brand PNG and a small SVG favicon. New description slides use external
+URLs listed below; the local studio photos remain unchanged.
 
 DARK PRESENTATION UPDATE
 Reference: owner-supplied armytek-bank-dark-v5.zip, 27 November 2026.
@@ -82,11 +83,47 @@ gray text, and solid #f9b000 accents. No blue-tinted interface colours remain.
 Existing photographs retain their natural colours. Layout and behaviour are
 unchanged.
 
-DESCRIPTION INFOGRAPHICS — RESEARCH LIMITATION, 27 November 2026
-Official Bear WRG, Elf C2 Max WR and Crystal Pro 3D page HTML contains
-English description-image URLs. Temporary requests to candidate images
-and alternative store hosts returned HTTP 403, including with a matching
-Referer. Remaining product-page requests were also unavailable. No image
-content was inferred from filenames, and none of these description images
-were embedded or packaged. Existing inspected product photos and verified
-text descriptions remain in place pending reviewable source images.
+REMOTE ENGLISH DESCRIPTION SLIDES
+Source: saved official product-page HTML from the project research.
+Owner confirmed browser embedding on 27 November 2026. No image downloads
+are included in this update. Individual URLs remain in the category HTML.
+
+wizard-wr | F06901PC | 20 slides
+https://armytek.com/flashlights/models/wizard/armytek-wizard-c2-wr-pcb-white/
+
+wizard-max | F06701PC | 22 slides
+https://armytek.com/flashlights/models/wizard/armytek-wizard-c2-pro-max-pcb-white/
+
+wizard-lr | F06702PC | 23 slides
+https://armytek.com/flashlights/models/wizard/armytek-wizard-c2-pro-max-lr-pcb-white/
+
+elf-c2 | F05103PC | 22 slides
+https://armytek.com/flashlights/models/elf/armytek-elf-c2-usb-c-pcb-white/
+
+elf-max | F10701PC | 24 slides
+https://armytek.com/flashlights/models/elf/armytek-elf-c2-max-usb-c-pcb-white/
+
+elf-lr | F10702PC | 25 slides
+https://armytek.com/flashlights/models/elf/armytek-elf-c2-max-lr-usb-c-pcb-white/
+
+elf-wr | F10801PC | 25 slides
+https://armytek.com/flashlights/models/elf/armytek-elf-c2-max-wr-usb-c-pcb-white/
+
+prime-pro | F08101C | 19 slides
+https://armytek.com/flashlights/models/prime/armytek-prime-c2-pro-magnet-usb-white/
+
+prime-max | F08601C | 20 slides
+https://armytek.com/flashlights/models/prime/armytek-prime-c2-pro-max-white/
+
+crystal | F07102G | 22 slides
+https://armytek.com/flashlights/models/crystal/armytek-crystal-usb-c-grey/
+
+crystal-3d | F10101R | 25 slides
+https://armytekstore.com/flashlights/armytek-crystal-pro-3d-red/
+
+bear | F09901C | 20 slides
+https://armytekstore.com/flashlights/models/bear/armytek-bear-wrg/
+
+The slide images themselves were not visually reviewed: source servers
+return 403 to the development environment. The image content must not be
+represented as screened or approved. Owner review remains necessary.

@@ -1,12 +1,12 @@
 ARMYTEK B2B WEBSITE — VERIFICATION
 Date: 27 November 2026
-Stage: prominent model navigation review; no release archive created.
+Stage: external product-description integration review; no release archive created.
 
 PASS — 14 English HTML pages, unique titles and descriptions.
 PASS — 3 catalogue categories and 12 complete model slides.
 PASS — 12 Product structured-data entries without prices/offers.
 PASS — 506 operational local page, asset and fragment references.
-PASS — HTML IDs, labels, image alt text and dimensions.
+PASS — HTML IDs, labels and image alt text; local image dimensions.
 PASS — JavaScript syntax and CSS parse.
 PASS — Required/optional enquiry fields and English validation errors.
 PASS — Model prefill, prepared email contents and recipient.
@@ -16,11 +16,12 @@ PASS — Carousel buttons, wrapping, keyboard, model picker and touch.
 PASS — Vertical touch gestures do not change a model.
 PASS — Responsive CSS branches: 1920→1280→1024→900→768→680→390→360→1920.
 PASS — Dark main/muted text, form notes, errors and CTA contrast >=4.5:1.
-PASS — No remote runtime scripts, fonts, maps or images.
+PASS — No remote scripts, fonts or maps; model description images are the
+       owner-authorized external resource exception.
 PASS — Only one non-personal browser-session preference is stored.
 PASS — 12 local model WebP images, 5 scene images and the brand PNG decode correctly.
-PASS — All raster images <=1200 pixels wide.
-PASS — Visual review of each selected product image and the selected scenes.
+PASS — All locally packaged raster images <=1200 pixels wide.
+PASS — Visual review of local studio product photos and local scenes.
 PASS — Case-insensitive content filter over current paths and text files.
 PASS — Prohibited text matches: 0.
 PASS — No old compiled application or former image collection in this tree.
@@ -47,12 +48,19 @@ PASS — Selector and both controls precede the first model in all categories.
 PASS — Counts 7/3/2, twelve unique model links and active model indication.
 PASS — Home and catalogue category counts expose all twelve models.
 PASS — Selector CSS: three columns desktop, two mobile; mobile controls expand.
-LIMIT — Remote description slides omitted: attempted downloads returned 403;
-visual review and reliable cross-host loading could not be confirmed.
+LIMIT — Source hosts deny the development environment; the owner confirmed
+loading of three representative source images in their own browser.
 
-ISOLATED EXTERNAL-IMAGE DIAGNOSTIC
-One additional noindex page: diagnostics/images.html. It is excluded from
-the 14 production-page counts above. Three external images load only after
-a visitor clicks; no proxy, automatic retries, remote scripts or form data.
-Synthetic load/error checks verify status text, one-shot loading and failure
-fallback. Actual source-server responses must be checked in a real browser.
+REMOTE DESCRIPTION UPDATE
+PASS — Twelve model-specific sets, 267 English image links from source HTML.
+PASS — Correct Crystal USB-C SKU F07102G, model mappings and source ordering.
+PASS — No description requests for initially hidden models or before viewport entry.
+PASS — Hash entry does not request the default model first.
+PASS — Returning to a model does not retry loaded/failed images.
+PASS — Image load/error states, fallback links and no-observer alternative.
+PASS — Description images fit the model width with automatic proportional height.
+PASS — Diagnostic page removed; privacy notes and asset versions updated.
+LIMIT — English image text and visual contents have not been reviewed; owner
+review is required before the final bank-facing release. HTML text filtering
+does not inspect pixels in remotely hosted images.
+LIMIT — Host anti-abuse settings and future source-image changes are external.
