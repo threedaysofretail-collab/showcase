@@ -1,6 +1,6 @@
 ARMYTEK B2B WEBSITE — VERIFICATION
 Date: 27 November 2026
-Stage: neutral graphite presentation review; no release archive created.
+Stage: prominent model navigation review; no release archive created.
 
 PASS — 14 English HTML pages, unique titles and descriptions.
 PASS — 3 catalogue categories and 12 complete model slides.
@@ -41,3 +41,11 @@ The final archive is deferred until revisions have finished.
 
 PASS — UI colour audit: neutral RGB channels or approved #f9b000 accent.
 PASS — Header, panels, fields, CTA, hover and focus colours use the RU palette.
+
+MODEL NAVIGATION UPDATE
+PASS — Selector and both controls precede the first model in all categories.
+PASS — Counts 7/3/2, twelve unique model links and active model indication.
+PASS — Home and catalogue category counts expose all twelve models.
+PASS — Selector CSS: three columns desktop, two mobile; mobile controls expand.
+LIMIT — Remote description slides omitted: attempted downloads returned 403;
+visual review and reliable cross-host loading could not be confirmed.

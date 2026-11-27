@@ -109,3 +109,12 @@ The interface now follows the owner-approved RU palette: #0f0f0f page,
 gray text, and solid #f9b000 accents. No blue-tinted interface colours remain.
 Existing photographs retain their natural colours. Layout and behaviour are
 unchanged.
+
+MODEL NAVIGATION UPDATE — 27 November 2026
+Category pages show all models and Previous/Next controls above the active
+product. Numbered buttons and a total count expose the full range. Mobile
+uses two selector columns and full-width Previous/Next controls. The home
+and catalogue overview show 7/3/2 model counts and 12 models in total.
+Descriptions remain unchanged: official infographic images could not be
+visually reviewed because attempted source downloads returned HTTP 403.
+No unreviewed remote description images are included in this revision.

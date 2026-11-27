@@ -81,3 +81,12 @@ The interface now follows the owner-approved RU palette: #0f0f0f page,
 gray text, and solid #f9b000 accents. No blue-tinted interface colours remain.
 Existing photographs retain their natural colours. Layout and behaviour are
 unchanged.
+
+DESCRIPTION INFOGRAPHICS — RESEARCH LIMITATION, 27 November 2026
+Official Bear WRG, Elf C2 Max WR and Crystal Pro 3D page HTML contains
+English description-image URLs. Temporary requests to candidate images
+and alternative store hosts returned HTTP 403, including with a matching
+Referer. Remaining product-page requests were also unavailable. No image
+content was inferred from filenames, and none of these description images
+were embedded or packaged. Existing inspected product photos and verified
+text descriptions remain in place pending reviewable source images.
