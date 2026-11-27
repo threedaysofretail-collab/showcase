@@ -102,3 +102,10 @@ Category/model structure, company records and the email draft remain intact.
 The theme is shared through assets/css/site.css. HTML style links include a
 version query so browsers request the new theme after publication.
 No backend files or alternative contact records are added by this update.
+
+NEUTRAL PALETTE UPDATE
+The interface now follows the owner-approved RU palette: #0f0f0f page,
+#181818/#161616/#202020 surfaces, #393939/#474747 borders, white and neutral
+gray text, and solid #f9b000 accents. No blue-tinted interface colours remain.
+Existing photographs retain their natural colours. Layout and behaviour are
+unchanged.

@@ -1,6 +1,6 @@
 ARMYTEK B2B WEBSITE — VERIFICATION
 Date: 27 November 2026
-Stage: dark presentation review; no release archive created.
+Stage: neutral graphite presentation review; no release archive created.
 
 PASS — 14 English HTML pages, unique titles and descriptions.
 PASS — 3 catalogue categories and 12 complete model slides.
@@ -38,3 +38,6 @@ OWNER-APPROVED CHANGES TO THE ORIGINAL BRIEF
 Static email workflow only; no PHP or database; no map; no public phone;
 no director information. Monday–Saturday09:00–18:00 Hong Kong time.
 The final archive is deferred until revisions have finished.
+
+PASS — UI colour audit: neutral RGB channels or approved #f9b000 accent.
+PASS — Header, panels, fields, CTA, hover and focus colours use the RU palette.

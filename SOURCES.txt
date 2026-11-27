@@ -74,3 +74,10 @@ PRIVACY DRAFT REFERENCE
 https://eur-lex.europa.eu/eli/reg/2016/679/
 General transparency and data-subject rights concepts. Actual applicability
 and the company's email/hosting arrangements require owner review.
+
+NEUTRAL PALETTE UPDATE
+The interface now follows the owner-approved RU palette: #0f0f0f page,
+#181818/#161616/#202020 surfaces, #393939/#474747 borders, white and neutral
+gray text, and solid #f9b000 accents. No blue-tinted interface colours remain.
+Existing photographs retain their natural colours. Layout and behaviour are
+unchanged.
