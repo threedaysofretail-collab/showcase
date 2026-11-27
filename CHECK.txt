@@ -49,3 +49,10 @@ PASS — Home and catalogue category counts expose all twelve models.
 PASS — Selector CSS: three columns desktop, two mobile; mobile controls expand.
 LIMIT — Remote description slides omitted: attempted downloads returned 403;
 visual review and reliable cross-host loading could not be confirmed.
+
+ISOLATED EXTERNAL-IMAGE DIAGNOSTIC
+One additional noindex page: diagnostics/images.html. It is excluded from
+the 14 production-page counts above. Three external images load only after
+a visitor clicks; no proxy, automatic retries, remote scripts or form data.
+Synthetic load/error checks verify status text, one-shot loading and failure
+fallback. Actual source-server responses must be checked in a real browser.

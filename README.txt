@@ -118,3 +118,11 @@ and catalogue overview show 7/3/2 model counts and 12 models in total.
 Descriptions remain unchanged: official infographic images could not be
 visually reviewed because attempted source downloads returned HTTP 403.
 No unreviewed remote description images are included in this revision.
+
+ISOLATED EXTERNAL-IMAGE DIAGNOSTIC
+Open diagnostics/images.html to test one description-image URL from each
+of the three official hosts in a real browser. Images are requested only
+once after clicking Load test images. There is no proxy or automatic retry.
+This noindex diagnostic is not linked from the public catalogue or sitemap.
+It is the only external-image exception to the production resource notes
+above. Image contents have not been approved for catalogue publication.
