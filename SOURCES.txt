@@ -147,3 +147,10 @@ entity's legal records and wholesale activity are stated separately.
 No global company founding dates, country counts, factory ownership by the
 Hong Kong entity or blanket performance/warranty guarantees were introduced.
 No additional photographs or external resources were added in this update.
+
+ENGLISH COPY REVIEW — 27 November 2026
+The requested homepage and About URL returned HTTP 403. Marketing language was adapted from indexed Armytek catalogue material and accessible official blog content; no second website address was supplied. Existing company facts, technical specifications and site-specific legal and enquiry text were retained or copy-edited.
+https://armytek.com/images/companies/1/Armytek_Catalog.pdf
+https://blog.armytek.com/
+https://blog.armytek.com/flashlights-and-accessories/learn-more-about-elf-models/
+https://blog.armytek.com/company-news/halloween-special-offers-save-on-wizard-c2-pro-and-wizard-c2-pro-max/

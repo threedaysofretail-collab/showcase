@@ -75,3 +75,6 @@ PASS — Links, metadata, existing model navigation and enquiry checks pass.
 PASS — Current text/path content filter reports no prohibited terms.
 LIMIT — The requested About URL could not be read directly; official-source
 availability and the sources actually used are recorded in SOURCES.txt.
+
+COPY REVIEW — 27 November 2026
+Homepage hero note and fact strip removed. Marketing copy and shared footers streamlined; company records remain in the company, contacts and legal pages and config.js. All 14 HTML pages reviewed and scanned for restricted terminology and Cyrillic. Existing product specifications, image URLs, links, contact data and form logic preserved. Remote infographic pixels have not been visually reviewed. No real-browser or email-delivery test was run for this copy revision.
